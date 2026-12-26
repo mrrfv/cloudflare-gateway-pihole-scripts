@@ -17,9 +17,9 @@
   },
   "type": "module",
   "dependencies": {
-    "dotenv": "18.0.9"
+    "dotenv": "18.0.10"
   },
   "engines": {
-    "node": "26.13.1"
+    "node": "26.15.1"
   }
 }
